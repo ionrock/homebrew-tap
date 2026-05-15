@@ -5,20 +5,20 @@
 class We < Formula
   desc "Apply YAML/JSON env files before running commands"
   homepage "https://github.com/ionrock/we"
-  version "0.8.3"
+  version "0.8.4"
 
   on_macos do
     on_intel do
-      url "https://github.com/ionrock/we/releases/download/v0.8.3/we_Darwin_x86_64.tar.gz"
-      sha256 "9059dbfbbf7c1d27bea8e49e34dc5fa1cd3d00aaebbf7b2d5027d75216f4aee1"
+      url "https://github.com/ionrock/we/releases/download/v0.8.4/we_Darwin_x86_64.tar.gz"
+      sha256 "ae9ba92f3c84ae20e0376f7a40c7781542848bb77ff1e562c3b3fa9fc47a3b62"
 
       def install
         bin.install "we"
       end
     end
     on_arm do
-      url "https://github.com/ionrock/we/releases/download/v0.8.3/we_Darwin_arm64.tar.gz"
-      sha256 "cdd122a99f0399aaa116b6c8faf483ad3e20062132ff438bf1544ed41f6f74d3"
+      url "https://github.com/ionrock/we/releases/download/v0.8.4/we_Darwin_arm64.tar.gz"
+      sha256 "fa9c76feaa9515a748caf1554ebe66a1546318b92288f746029fd471f4e2c521"
 
       def install
         bin.install "we"
@@ -29,8 +29,8 @@ class We < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/ionrock/we/releases/download/v0.8.3/we_Linux_x86_64.tar.gz"
-        sha256 "5ab3d9ca0551ab817a1526a3395bd273f776cf3c9eedce0196b2eda341061c86"
+        url "https://github.com/ionrock/we/releases/download/v0.8.4/we_Linux_x86_64.tar.gz"
+        sha256 "4efa8d6069532d57b27448e97a14c45055be135c844c4b030785b5f5a5d386fe"
 
         def install
           bin.install "we"
@@ -39,8 +39,8 @@ class We < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/ionrock/we/releases/download/v0.8.3/we_Linux_arm64.tar.gz"
-        sha256 "875479a4fe5373bbe8fee033c4b18b72adb5971eb2159bfb235b7416fdfd753b"
+        url "https://github.com/ionrock/we/releases/download/v0.8.4/we_Linux_arm64.tar.gz"
+        sha256 "fa0880ef643c2b62ab32fb5d7b9b4b470e7fa2b7a4d038b3c2f906d405643ef3"
 
         def install
           bin.install "we"
@@ -50,6 +50,6 @@ class We < Formula
   end
 
   test do
-    system "#{bin}/we", "--help"
+    system "#{bin}/we", "--version"
   end
 end
