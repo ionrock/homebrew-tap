@@ -5,20 +5,20 @@
 class We < Formula
   desc "Apply YAML/JSON env files before running commands"
   homepage "https://github.com/ionrock/we"
-  version "0.8.4"
+  version "0.8.5"
 
   on_macos do
     on_intel do
-      url "https://github.com/ionrock/we/releases/download/v0.8.4/we_Darwin_x86_64.tar.gz"
-      sha256 "ae9ba92f3c84ae20e0376f7a40c7781542848bb77ff1e562c3b3fa9fc47a3b62"
+      url "https://github.com/ionrock/we/releases/download/v0.8.5/we_Darwin_x86_64.tar.gz"
+      sha256 "7461cba814bc67c5bdfb34e0b8a7d3333a66b7970e8e9485cef42f7a448b7d79"
 
       def install
         bin.install "we"
       end
     end
     on_arm do
-      url "https://github.com/ionrock/we/releases/download/v0.8.4/we_Darwin_arm64.tar.gz"
-      sha256 "fa9c76feaa9515a748caf1554ebe66a1546318b92288f746029fd471f4e2c521"
+      url "https://github.com/ionrock/we/releases/download/v0.8.5/we_Darwin_arm64.tar.gz"
+      sha256 "415d6a4f140e53506c8980f257f40bc59ef90a58f1fa710ceadcaaba6cfdc631"
 
       def install
         bin.install "we"
@@ -29,8 +29,8 @@ class We < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/ionrock/we/releases/download/v0.8.4/we_Linux_x86_64.tar.gz"
-        sha256 "4efa8d6069532d57b27448e97a14c45055be135c844c4b030785b5f5a5d386fe"
+        url "https://github.com/ionrock/we/releases/download/v0.8.5/we_Linux_x86_64.tar.gz"
+        sha256 "bea9b6e5afd4c6b70fc183ce0138c75aeade438fafd5c8b8c7e68dcd8f29a8a4"
 
         def install
           bin.install "we"
@@ -39,8 +39,8 @@ class We < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/ionrock/we/releases/download/v0.8.4/we_Linux_arm64.tar.gz"
-        sha256 "fa0880ef643c2b62ab32fb5d7b9b4b470e7fa2b7a4d038b3c2f906d405643ef3"
+        url "https://github.com/ionrock/we/releases/download/v0.8.5/we_Linux_arm64.tar.gz"
+        sha256 "9eb74295b65307bf36d6b9eafc8ac38c1ef67b48292ebcac68ae45b6313d9676"
 
         def install
           bin.install "we"
